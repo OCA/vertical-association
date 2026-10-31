@@ -6,12 +6,14 @@
 from datetime import date, datetime, timedelta
 
 from freezegun import freeze_time
+from lxml import etree
 from psycopg2 import IntegrityError
 
 from odoo import fields
 from odoo.exceptions import UserError, ValidationError
 from odoo.tests import Form, common
 from odoo.tools import mute_logger
+from odoo.tools.safe_eval import safe_eval
 
 
 @freeze_time("2025-01-01")
@@ -553,4 +555,29 @@ class TestMembership(common.TransactionCase):
                     "membership_state": "free",
                 }
             ],
+        )
+
+    def test_membership_product_created_from_partner(self):
+        """A membership product created from a membership line is a service"""
+        arch = self.env["res.partner"].get_view(
+            self.env.ref("membership.view_partner_form").id
+        )["arch"]
+        field = etree.fromstring(arch).xpath(
+            "//field[@name='member_lines']/form//field[@name='membership_id']"
+        )[0]
+        product = (
+            self.env["product.product"]
+            .with_context(**safe_eval(field.get("context")))
+            .create(
+                {
+                    "name": "Membership created from a partner",
+                    "membership_date_from": "2025-01-01",
+                    "membership_date_to": "2025-12-31",
+                }
+            )
+        )
+        self.assertEqual(product.type, "service")
+        self.assertIn(
+            product,
+            self.env["product.product"].search(safe_eval(field.get("domain"))),
         )
