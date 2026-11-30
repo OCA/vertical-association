@@ -4,10 +4,12 @@
 import datetime
 
 from odoo import exceptions, fields
-from odoo.tests import Form, TransactionCase
+from odoo.tests import Form
+
+from odoo.addons.account.tests.common import AccountTestInvoicingCommon
 
 
-class TestMembershipProrateVariablePeriod(TransactionCase):
+class TestMembershipProrateVariablePeriod(AccountTestInvoicingCommon):
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
@@ -21,20 +23,7 @@ class TestMembershipProrateVariablePeriod(TransactionCase):
                 "membership_interval_unit": "weeks",
             }
         )
-        receivable = cls.env["account.account"].create(
-            {
-                "name": "Test receivable account",
-                "code": "TEST.RA",
-                "account_type": "asset_receivable",
-                "reconcile": True,
-            }
-        )
-        cls.partner = cls.env["res.partner"].create(
-            {
-                "name": "Test",
-                "property_account_receivable_id": receivable.id,
-            }
-        )
+        cls.partner = cls.env["res.partner"].create({"name": "Test"})
 
     def create_invoice(self, invoice_date):
         invoice_form = Form(
@@ -48,10 +37,10 @@ class TestMembershipProrateVariablePeriod(TransactionCase):
 
     def test_create_invoice_membership_product_wo_prorate(self):
         self.product.membership_prorate = False
-        invoice = self.create_invoice(datetime.date.today())
+        invoice = self.create_invoice(fields.Date.today())
         self.assertAlmostEqual(invoice.invoice_line_ids[0].quantity, 1.0, 2)
-        self.assertTrue(self.partner.member_lines)
-        self.assertEqual(self.partner.member_lines[0].state, "waiting")
+        self.assertTrue(self.partner.member_line_ids)
+        self.assertEqual(self.partner.member_line_ids[0].state, "waiting")
         self.assertEqual(self.partner.membership_state, "waiting")
 
     def test_create_invoice_membership_product_prorate_fixed(self):
@@ -64,42 +53,45 @@ class TestMembershipProrateVariablePeriod(TransactionCase):
     def test_create_invoice_membership_product_prorate_week(self):
         invoice = self.create_invoice("2015-01-01")  # It's thursday
         self.assertAlmostEqual(invoice.invoice_line_ids[0].quantity, 0.43, 2)
-        self.assertTrue(self.partner.member_lines)
-        self.assertEqual(self.partner.member_lines[0].state, "waiting")
+        self.assertTrue(self.partner.member_line_ids)
+        self.assertEqual(self.partner.member_line_ids[0].state, "waiting")
         self.assertEqual(
-            self.partner.member_lines[0].date_from,
+            self.partner.member_line_ids[0].date_from,
             fields.Date.from_string("2015-01-01"),
         )
         self.assertEqual(
-            self.partner.member_lines[0].date_to, fields.Date.from_string("2015-01-04")
+            self.partner.member_line_ids[0].date_to,
+            fields.Date.from_string("2015-01-04"),
         )
 
     def test_create_invoice_membership_product_prorate_month(self):
         self.product.membership_interval_unit = "months"
         invoice = self.create_invoice("2015-04-15")
         self.assertAlmostEqual(invoice.invoice_line_ids[0].quantity, 0.5, 2)
-        self.assertTrue(self.partner.member_lines)
-        self.assertEqual(self.partner.member_lines[0].state, "waiting")
+        self.assertTrue(self.partner.member_line_ids)
+        self.assertEqual(self.partner.member_line_ids[0].state, "waiting")
         self.assertEqual(
-            self.partner.member_lines[0].date_from,
+            self.partner.member_line_ids[0].date_from,
             fields.Date.from_string("2015-04-15"),
         )
         self.assertEqual(
-            self.partner.member_lines[0].date_to, fields.Date.from_string("2015-04-30")
+            self.partner.member_line_ids[0].date_to,
+            fields.Date.from_string("2015-04-30"),
         )
 
     def test_create_invoice_membership_product_prorate_year(self):
         self.product.membership_interval_unit = "years"
         invoice = self.create_invoice("2016-07-01")
         self.assertAlmostEqual(invoice.invoice_line_ids[0].quantity, 0.5, 2)
-        self.assertTrue(self.partner.member_lines)
-        self.assertEqual(self.partner.member_lines[0].state, "waiting")
+        self.assertTrue(self.partner.member_line_ids)
+        self.assertEqual(self.partner.member_line_ids[0].state, "waiting")
         self.assertEqual(
-            self.partner.member_lines[0].date_from,
+            self.partner.member_line_ids[0].date_from,
             fields.Date.from_string("2016-07-01"),
         )
         self.assertEqual(
-            self.partner.member_lines[0].date_to, fields.Date.from_string("2016-12-31")
+            self.partner.member_line_ids[0].date_to,
+            fields.Date.from_string("2016-12-31"),
         )
 
     def test_get_next_date(self):
@@ -150,6 +142,16 @@ class TestMembershipProrateVariablePeriod(TransactionCase):
         self.assertEqual(
             datetime.date(day=1, month=1, year=2021),
             self.product._get_next_date(date, qty=3),
+        )
+
+    def test_get_next_date_fixed(self):
+        # Fixed periods keep the membership end date, whatever the interval
+        self.product.membership_date_from = "2017-01-01"
+        self.product.membership_date_to = "2017-12-31"
+        self.product.membership_type = "fixed"
+        self.assertEqual(
+            datetime.date(day=1, month=1, year=2018),
+            self.product._get_next_date(fields.Date.from_string("2017-04-01")),
         )
 
     def test_exceptions(self):

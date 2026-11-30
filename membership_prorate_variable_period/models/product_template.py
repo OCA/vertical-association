@@ -11,7 +11,10 @@ class ProductTemplate(models.Model):
     _inherit = "product.template"
 
     def _get_next_date(self, date, qty=1):
-        next_date = super()._get_next_date(date)
+        # Fixed-period products keep the membership end date; membership calls
+        # this method for every membership product, not only the variable ones
+        if self.membership_type != "variable":
+            return super()._get_next_date(date, qty=qty)
         if self.membership_interval_unit == "days":
             raise exceptions.UserError(
                 self.env._("It's not possible to prorate daily periods.")
