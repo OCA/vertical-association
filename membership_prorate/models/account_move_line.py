@@ -30,10 +30,8 @@ class AccountMoveLine(models.Model):
                 "quantity": 1.0,
                 "date_from": date_invoice,
             }
-        if date_invoice < date_from:
-            date_invoice = date_from
-        if date_invoice > date_to:
-            date_invoice = date_to
+        date_invoice = max(date_invoice, date_from)
+        date_invoice = min(date_invoice, date_to)
         theoretical_duration = date_to - date_from + timedelta(1)
         real_duration = date_to - date_invoice
         if theoretical_duration != real_duration:
