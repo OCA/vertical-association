@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="UTF-8" ?>
 <odoo noupdate="1">
     <record id="membership_product_product_public" model="ir.rule">
         <field name="name">Product membership: Public</field>
