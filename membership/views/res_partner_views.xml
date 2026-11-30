@@ -98,7 +98,6 @@
                     <filter
                         string="Membership Category"
                         name="membership_category_ids"
-                        domain="[('membership_state', 'in', ['invoiced', 'paid'])]"
                         context="{'group_by':'membership_category_ids'}"
                     />
                 </group>
@@ -223,7 +222,7 @@
                             <field name="membership_id" />
                             <field name="category_id" optional="hide" />
                             <field name="member_price" />
-                            <field name="account_invoice_id" />
+                            <field name="account_invoice_id" widget="many2one" />
                             <field name="state" />
                         </list>
                         <form>

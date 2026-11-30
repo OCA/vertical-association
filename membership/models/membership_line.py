@@ -16,12 +16,8 @@ class MembershipLine(models.Model):
     _order = "date_to desc, id desc"
     _description = "Membership Line"
 
-    partner_id = fields.Many2one(
-        "res.partner", string="Partner", ondelete="restrict", index=True
-    )
-    membership_id = fields.Many2one(
-        "product.product", string="Membership", required=True
-    )
+    partner_id = fields.Many2one("res.partner", ondelete="restrict", index=True)
+    membership_id = fields.Many2one("product.product", required=True)
     category_id = fields.Many2one(
         comodel_name="membership.membership_category",
         related="membership_id.membership_category_id",

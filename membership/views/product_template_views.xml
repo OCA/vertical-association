@@ -68,7 +68,8 @@
                             <field name="name" class="fw-bolder fs-5" />
                             <span class="badge rounded-pill ms-auto">
                                 <i
-                                    class="fa fa-money"
+                                    class="oi me-1"
+                                    data-icon="payments"
                                     role="img"
                                     aria-label="Price"
                                     title="Price"
@@ -78,14 +79,15 @@
                         </div>
                         <div>
                             <i
-                                class="fa fa-clock-o"
+                                class="oi me-1"
+                                data-icon="schedule"
                                 role="img"
                                 aria-label="Period"
                                 title="Period"
                             />
                             <strong> From: </strong>
                             <field name="membership_date_from" />
-                            <strong> To:</strong>
+                            <strong> To: </strong>
                             <field name="membership_date_to" />
                         </div>
                     </t>
