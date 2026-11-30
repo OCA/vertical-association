@@ -52,7 +52,7 @@
 
                                 <t t-foreach="memberships_data" t-as="membership_data">
                                     <a
-                                        t-attf-href="/members/association/#{membership_data['id']}#{current_country and '/country/%s' % slug(current_country) or ''}#{search}"
+                                        t-attf-href="/members/association/#{membership_data['id']}#{current_country and '/country/%s' % slug(current_country) or ''}#{search_url}"
                                         t-attf-class="dropdown-item#{membership_id and membership_data['id'] == membership_id and ' active' or ''}"
                                     >
                                         <t t-out="membership_data['name']" />
@@ -65,9 +65,7 @@
                             method="get"
                             class="o_membership_search navbar-search col-12 col-md-auto"
                         >
-                            <t t-call="website.website_search_box">
-                                <t t-set="search" t-value="post.get('search', '')" />
-                            </t>
+                            <t t-call="website.website_search_box" />
                         </form>
                     </div>
                     <div class="d-flex justify-content-center mb-3">
@@ -148,7 +146,7 @@
                         t-if="country['country_id'][1]"
                     >
                         <a
-                            t-attf-href="/members#{membership_id and '/association/%s' % membership_id or ''}#{country['country_id'][0] and '/country/%s' % slug(country['country_id']) or ''}#{search}"
+                            t-attf-href="/members#{membership_id and '/association/%s' % membership_id or ''}#{country['country_id'][0] and '/country/%s' % slug(country['country_id']) or ''}#{search_url}"
                             t-attf-class="dropdown-item d-flex justify-content-between align-items-center#{country['country_id'][0] == current_country_id and ' active' or ''}"
                         >
                             <t t-out="country['country_id'][1]" />
@@ -197,8 +195,9 @@
                         data-bs-toggle="modal"
                         data-bs-target=".partner_map_modal"
                     >
-                        <span
-                            class="fa fa-external-link"
+                        <i
+                            class="oi"
+                            data-icon="open_in_new"
                             role="img"
                             aria-label="External link"
                             title="External link"

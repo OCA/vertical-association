@@ -16,4 +16,15 @@
         </BuilderRow>
     </t>
 
+    <t t-inherit="website.BuilderOptions" t-inherit-mode="extension">
+        <xpath expr="//t[@id='page_options_hook']" position="after">
+            <membership_option
+                selector="main:has(#oe_structure_website_membership_index_1)"
+                title="Membership Snippet Options"
+                groups='["website.group_website_designer"]'
+                editableOnly="false"
+            />
+        </xpath>
+    </t>
+
 </templates>

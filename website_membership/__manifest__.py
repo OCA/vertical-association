@@ -3,7 +3,7 @@
 {
     "name": "Online Members Directory",
     "summary": "Publish your members directory",
-    "version": "19.0.1.0.0",
+    "version": "20.0.1.0.0",
     "category": "Membership",
     "author": "Odoo, Odoo Community Association (OCA)",
     "website": "https://github.com/OCA/vertical-association",
@@ -11,8 +11,7 @@
     "data": [
         "views/product_template_views.xml",
         "views/website_membership_templates.xml",
-        "security/ir.model.access.csv",
-        "security/website_membership.xml",
+        "security/ir.access.csv",
     ],
     "demo": ["demo/membership_demo.xml"],
     "installable": True,

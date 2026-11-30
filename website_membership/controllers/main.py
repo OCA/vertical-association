@@ -125,10 +125,12 @@ class WebsiteMembership(http.Controller):
                 membership_lines = MembershipLine.sudo().search(
                     line_domain, offset, limit
                 )
-        page_partner_ids = set(m.partner_id.id for m in membership_lines)
+        page_partner_ids = {m.partner_id.id for m in membership_lines}
         # get google maps localization of partners
         google_map_partner_ids = []
-        if request.website.is_view_active("website_membership.opt_index_google_map"):
+        if request.env.website.is_view_active(
+            "website_membership.opt_index_google_map"
+        ):
             google_map_partner_ids = MembershipLine.search(
                 line_domain
             )._get_published_companies(limit=2000)
@@ -172,14 +174,14 @@ class WebsiteMembership(http.Controller):
                 ]
                 count_members += len(free_partners)
         google_map_partner_ids = ",".join(str(it) for it in google_map_partner_ids)
-        google_maps_api_key = request.website.google_maps_api_key
+        google_maps_api_key = request.env.website.google_maps_api_key
         partners = {p.id: p for p in Partner.sudo().browse(list(page_partner_ids))}
         base_url = "/members{}{}".format(
             f"/association/{membership_id}" if membership_id else "",
             f"/country/{country_id}" if country_id else "",
         )
         # request pager for lines
-        pager = request.website.pager(
+        pager = request.env.website.pager(
             url=base_url,
             total=count_members,
             page=page,
@@ -200,7 +202,8 @@ class WebsiteMembership(http.Controller):
             "google_map_partner_ids": google_map_partner_ids,
             "pager": pager,
             "post": post,
-            "search": f"?{werkzeug.urls.url_encode(post)}",
+            "search": post_name,
+            "search_url": f"?{werkzeug.urls.url_encode(post)}",
             "search_count": count_members,
             "google_maps_api_key": google_maps_api_key,
         }

@@ -1,0 +1,6 @@
+id,name,model_id,group_id/id,operation,domain
+access_membership_product_product_public,product.product public,product.product,base.group_public,r,
+access_membership_product_template_public,product.template public,product.template,base.group_public,r,"[('website_published', '=', True), ('product_variant_ids.membership', '=', True)]"
+access_membership_product_template_portal,product.template portal,product.template,base.group_portal,r,"[('website_published', '=', True), ('product_variant_ids.membership', '=', True)]"
+access_membership_membership_line_public,membership.membership_line public,membership.membership_line,base.group_public,r,"[('partner_id.website_published', '=', True)]"
+access_membership_membership_line_portal,membership.membership_line portal,membership.membership_line,base.group_portal,r,"[('partner_id.website_published', '=', True)]"

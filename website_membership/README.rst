@@ -21,18 +21,27 @@ Online Members Directory
     :target: http://www.gnu.org/licenses/lgpl-3.0-standalone.html
     :alt: License: LGPL-3
 .. |badge3| image:: https://img.shields.io/badge/github-OCA%2Fvertical--association-lightgray.png?logo=github
-    :target: https://github.com/OCA/vertical-association/tree/19.0/website_membership
+    :target: https://github.com/OCA/vertical-association/tree/20.0/website_membership
     :alt: OCA/vertical-association
 .. |badge4| image:: https://img.shields.io/badge/weblate-Translate%20me-F47D42.png
-    :target: https://translation.odoo-community.org/projects/vertical-association-19-0/vertical-association-19-0-website_membership
+    :target: https://translation.odoo-community.org/projects/vertical-association-20-0/vertical-association-20-0-website_membership
     :alt: Translate me on Weblate
 .. |badge5| image:: https://img.shields.io/badge/runboat-Try%20me-875A7B.png
-    :target: https://runboat.odoo-community.org/builds?repo=OCA/vertical-association&target_branch=19.0
+    :target: https://runboat.odoo-community.org/builds?repo=OCA/vertical-association&target_branch=20.0
     :alt: Try me on Runboat
 
 |badge1| |badge2| |badge3| |badge4| |badge5|
 
-Publish your members/association directory publicly.
+Publish the members of an association on its website, as a public
+directory.
+
+Visitors can browse the members that have a paid membership, filter them
+by membership level and country, search them by name, and open the page
+of each member. Only published members with a published membership level
+are listed.
+
+The module also adds a block to the website editor to show or hide the
+location filters and the world map on the directory page.
 
 This module is a backport from Odoo SA and as such, it is not included
 in the OCA CLA. That means we do not have a copy of the copyright on it
@@ -50,13 +59,48 @@ This module was ported from Odoo v18.
 
 Related to membership context
 
+Configuration
+=============
+
+- Membership > Products: publish each membership level on the website.
+- Contacts: publish them and give them a paid membership line.
+- Companies only: in 20.0 a contact is a company when it has a VAT
+  number and no parent. Contacts without VAT do not appear.
+- World map: needs a Google Maps API key in the website settings.
+- Website editor: the *Membership Snippet Options* block on ``/members``
+  shows or hides *Location* and *World Map* (website designers only).
+
+Usage
+=====
+
+The directory is public. Visitors do not need to sign in.
+
+1. Open ``/members``. The members are grouped by country, with their
+   membership level.
+2. Use the filters to narrow the list by membership level (*All
+   Associations*) and by country (*All Countries*), or search by name.
+3. Click a member to open its page at ``/members/<member>``, with its
+   details.
+4. If the Google Maps API key is set, the world map shows the listed
+   members by location. Without the key, the map is not shown.
+
+Add a link to the directory:
+
+- In the website editor, add or edit a menu item and type ``mem`` in its
+  URL field. ``/members (Members)`` appears under *Apps url*: pick it.
+- Or type ``/members`` as the URL.
+
+Use these results to check the setup: a published membership with a
+published, paid member should appear, while an unpublished membership or
+an unpublished member should not.
+
 Bug Tracker
 ===========
 
 Bugs are tracked on `GitHub Issues <https://github.com/OCA/vertical-association/issues>`_.
 In case of trouble, please check there if your issue has already been reported.
 If you spotted it first, help us to smash it by providing a detailed and welcomed
-`feedback <https://github.com/OCA/vertical-association/issues/new?body=module:%20website_membership%0Aversion:%2019.0%0A%0A**Steps%20to%20reproduce**%0A-%20...%0A%0A**Current%20behavior**%0A%0A**Expected%20behavior**>`_.
+`feedback <https://github.com/OCA/vertical-association/issues/new?body=module:%20website_membership%0Aversion:%2020.0%0A%0A**Steps%20to%20reproduce**%0A-%20...%0A%0A**Current%20behavior**%0A%0A**Expected%20behavior**>`_.
 
 Do not contact contributors directly about support or help with technical issues.
 
@@ -81,6 +125,6 @@ OCA, or the Odoo Community Association, is a nonprofit organization whose
 mission is to support the collaborative development of Odoo features and
 promote its widespread use.
 
-This module is part of the `OCA/vertical-association <https://github.com/OCA/vertical-association/tree/19.0/website_membership>`_ project on GitHub.
+This module is part of the `OCA/vertical-association <https://github.com/OCA/vertical-association/tree/20.0/website_membership>`_ project on GitHub.
 
 You are welcome to contribute. To learn how please visit https://odoo-community.org/page/Contribute.
