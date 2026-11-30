@@ -11,6 +11,8 @@ from odoo.addons.membership.tests.common import TestMembershipCommon
 
 
 class TestMembershipDelegate(TestMembershipCommon):
+    _test_user_groups = None
+
     def test_01_delegate(self):
         """Delegates membership to partner 2"""
         invoice = self.partner_1.create_membership_invoice(self.membership_1, 1.0)
