@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="UTF-8" ?>
 <!-- Copyright 2016 Tecnativa - Atonio Espinosa
      License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl.html). -->
 <odoo>
@@ -36,8 +36,8 @@
         </field>
     </record>
     <menuitem
-        action="membership_withdrawal_reason_action"
         id="menu_membership_withdrawal_reason"
+        action="membership_withdrawal_reason_action"
         name="Membership withdrawal reasons"
         parent="membership.menu_marketing_config_association"
         sequence="3"
