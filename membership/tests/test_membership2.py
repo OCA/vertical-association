@@ -3,7 +3,7 @@
 # Copyright 2019 Onestein - Andrea Stirpe
 # License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl).
 
-from datetime import date, datetime, timedelta
+from datetime import date, timedelta
 
 from freezegun import freeze_time
 from psycopg2 import IntegrityError
@@ -18,6 +18,8 @@ from odoo.addons.base.tests.common import BaseCommon
 
 @freeze_time("2025-01-01")
 class TestMembership(BaseCommon):
+    _test_user_groups = None
+
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
@@ -442,7 +444,7 @@ class TestMembership(BaseCommon):
         )
         self.child.is_adhered_member = True
         self.child.membership_start_adhered = "2018-01-26"
-        self.assertEqual(self.child.membership_start, datetime(2018, 1, 26).date())
+        self.assertEqual(self.child.membership_start, date(2018, 1, 26))
         self.child.associate_member_id = False
         self.assertFalse(self.child.is_adhered_member)
 

@@ -44,9 +44,12 @@ class ProductTemplate(models.Model):
     def _compute_membership_category_id(self):
         """Reset the Membership Category in case a different Company is set"""
         for record in self:
-            if record.company_id and record.membership_category_id.company_id:
-                if record.membership_category_id.company_id != record.company_id:
-                    record.membership_category_id = False
+            if (
+                record.company_id
+                and record.membership_category_id.company_id
+                and record.membership_category_id.company_id != record.company_id
+            ):
+                record.membership_category_id = False
 
     @api.constrains("membership_date_from", "membership_date_to", "membership")
     def _check_membership_dates(self):

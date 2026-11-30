@@ -20,9 +20,7 @@ class ReportMembership(models.Model):
     tot_pending = fields.Float(string="Pending Amount", digits=0, readonly=True)
     tot_earned = fields.Float(string="Earned Amount", digits=0, readonly=True)
     partner_id = fields.Many2one("res.partner", string="Member", readonly=True)
-    associate_member_id = fields.Many2one(
-        "res.partner", string="Associate Member", readonly=True
-    )
+    associate_member_id = fields.Many2one("res.partner", readonly=True)
     membership_id = fields.Many2one(
         "product.product", string="Membership Product", readonly=True
     )
@@ -34,7 +32,7 @@ class ReportMembership(models.Model):
         readonly=True,
     )
     user_id = fields.Many2one("res.users", string="Salesperson", readonly=True)
-    company_id = fields.Many2one("res.company", string="Company", readonly=True)
+    company_id = fields.Many2one("res.company", readonly=True)
     quantity = fields.Integer(readonly=True)
 
     def init(self):
