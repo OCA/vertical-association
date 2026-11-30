@@ -1,0 +1,3 @@
+odoo-addon-membership @ git+https://github.com/OCA/vertical-association.git@refs/pull/243/head#subdirectory=membership
+odoo-addon-membership_prorate @ git+https://github.com/OCA/vertical-association.git@refs/pull/247/head#subdirectory=membership_prorate
+odoo-addon-membership_variable_period @ git+https://github.com/OCA/vertical-association.git@refs/pull/249/head#subdirectory=membership_variable_period
