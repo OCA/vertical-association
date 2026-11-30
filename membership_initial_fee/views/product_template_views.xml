@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="UTF-8" ?>
 <odoo>
     <record id="membership_products_form_initial_fee" model="ir.ui.view">
         <field name="name">Membership Products (initial fee)</field>
