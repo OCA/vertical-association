@@ -13,7 +13,7 @@ class AccountMoveLine(models.Model):
     _inherit = "account.move.line"
 
     def _prepare_membership_line(self, move, product, price_unit, qty=1.0):
-        qty = int(math.ceil(qty))
+        qty = math.ceil(qty)
         date_from = move.invoice_date or fields.Date.today()
         date_to = product.product_tmpl_id._get_next_date(date_from, qty=qty)
         date_to = date_to and (date_to - timedelta(days=1)) or False

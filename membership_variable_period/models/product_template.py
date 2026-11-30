@@ -24,7 +24,7 @@ class ProductTemplate(models.Model):
         """
         res = super()._get_next_date(date, qty=qty)
         if self.membership_type == "variable":
-            delta = self.membership_interval_qty * int(math.ceil(qty))
+            delta = self.membership_interval_qty * math.ceil(qty)
             if isinstance(date, str):
                 date = fields.Date.from_string(date)
             if self.membership_interval_unit == "days":
