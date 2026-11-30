@@ -89,6 +89,23 @@ class TestMembershipInitialFee(AccountTestInvoicingCommon):
         ).create_membership_invoice(self.product_percentage, 150.0)
         self.check_membership_invoice(invoice, 15.0)
 
+    def test_create_invoice_no_initial_fee_associate_member(self):
+        # Odoo 20 renamed associate_member to associate_member_id
+        self.partner.with_context(check_move_validity=False).create_membership_invoice(
+            self.product_fixed, 1.0
+        )
+        child = self.env["res.partner"].create(
+            {"name": "Child", "associate_member_id": self.partner.id}
+        )
+        invoice = child.with_context(
+            check_move_validity=False
+        ).create_membership_invoice(self.product_percentage, 150.0)
+        self.assertEqual(
+            len(invoice.invoice_line_ids),
+            1,
+            "The associate member already has membership lines: no initial fee",
+        )
+
     def test_create_invoice_initial_fee_taxes(self):
         # In Odoo 19 account.tax requires an explicit tax group and
         # country when no localized chart of accounts is installed.

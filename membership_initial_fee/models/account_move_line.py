@@ -44,7 +44,7 @@ class AccountMoveLine(models.Model):
             return False
         # If we are associated to another partner membership, evaluate that
         # partner lines
-        partner = self.partner_id.associate_member or self.move_id.partner_id
+        partner = self.partner_id.associate_member_id or self.move_id.partner_id
         # By default, partner to check is the partner of the invoice, but
         # if a special method is found, overwritten in other modules, then
         # the partner is got from that method
