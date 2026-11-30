@@ -4,10 +4,14 @@
 from datetime import timedelta
 
 from odoo import fields
-from odoo.tests.common import TransactionCase
+
+from odoo.addons.base.tests.common import BaseCommon
 
 
-class TestMembership(TransactionCase):
+class TestMembership(BaseCommon):
+    # Keep running as the superuser, as with TransactionCase: no extra groups needed
+    _test_user_groups = None
+
     @classmethod
     def setUpClass(self):
         super().setUpClass()
