@@ -9,35 +9,40 @@ msgstr ""
 "Project-Id-Version: Odoo Server 10.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2017-08-04 02:43+0000\n"
-"PO-Revision-Date: 2017-08-04 02:43+0000\n"
-"Last-Translator: OCA Transbot <transbot@odoo-community.org>, 2017\n"
+"PO-Revision-Date: 2026-12-14 16:47+0000\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: Galician (https://www.transifex.com/oca/teams/23907/gl/)\n"
 "Language: gl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: membership_withdrawal
 #: model:ir.model.fields,field_description:membership_withdrawal.field_membership_withdrawal_reason__active
 #: model_terms:ir.ui.view,arch_db:membership_withdrawal.membership_withdrawal_reason_search_view
+#, fuzzy
 msgid "Active"
-msgstr ""
+msgstr "Activo"
 
 #. module: membership_withdrawal
 #: model_terms:ir.ui.view,arch_db:membership_withdrawal.membership_withdrawal_reason_search_view
+#, fuzzy
 msgid "Archived"
-msgstr ""
+msgstr "Arquivado"
 
 #. module: membership_withdrawal
 #: model:membership.withdrawal_reason,name:membership_withdrawal.reason_company_bankrupt
+#, fuzzy
 msgid "Company bankrupt"
-msgstr ""
+msgstr "Quebra da empresa"
 
 #. module: membership_withdrawal
 #: model:ir.model,name:membership_withdrawal.model_res_partner
+#, fuzzy
 msgid "Contact"
-msgstr ""
+msgstr "Contacto"
 
 #. module: membership_withdrawal
 #: model:ir.model.fields,field_description:membership_withdrawal.field_membership_withdrawal_reason__create_uid
@@ -51,13 +56,15 @@ msgstr "Creado en"
 
 #. module: membership_withdrawal
 #: model:ir.model.fields,help:membership_withdrawal.field_membership_membership_line__date_withdrawal
+#, fuzzy
 msgid "Date when member requested membership withdrawal"
-msgstr ""
+msgstr "Data de solicitude de finalización da afiliación"
 
 #. module: membership_withdrawal
 #: model:ir.model.fields,field_description:membership_withdrawal.field_membership_withdrawal_reason__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: membership_withdrawal
 #: model:ir.model.fields,field_description:membership_withdrawal.field_membership_withdrawal_reason__id
@@ -81,26 +88,30 @@ msgstr "Última actualización en"
 
 #. module: membership_withdrawal
 #: model:ir.model,name:membership_withdrawal.model_membership_membership_line
+#, fuzzy
 msgid "Membership Line"
-msgstr ""
+msgstr "Liña da afiliación"
 
 #. module: membership_withdrawal
 #: model:ir.model.fields,field_description:membership_withdrawal.field_res_partner__membership_last_withdrawal_date
 #: model:ir.model.fields,field_description:membership_withdrawal.field_res_users__membership_last_withdrawal_date
+#, fuzzy
 msgid "Membership withdrawal date"
-msgstr ""
+msgstr "Data de baixa"
 
 #. module: membership_withdrawal
 #: model:ir.model.fields,field_description:membership_withdrawal.field_res_partner__membership_last_withdrawal_reason_id
 #: model:ir.model.fields,field_description:membership_withdrawal.field_res_users__membership_last_withdrawal_reason_id
+#, fuzzy
 msgid "Membership withdrawal reason"
-msgstr ""
+msgstr "Razón da baixa"
 
 #. module: membership_withdrawal
 #: model:ir.actions.act_window,name:membership_withdrawal.membership_withdrawal_reason_action
 #: model:ir.ui.menu,name:membership_withdrawal.menu_membership_withdrawal_reason
+#, fuzzy
 msgid "Membership withdrawal reasons"
-msgstr ""
+msgstr "Razóns de baixa"
 
 #. module: membership_withdrawal
 #: model:ir.model.fields,field_description:membership_withdrawal.field_membership_withdrawal_reason__name
@@ -109,51 +120,60 @@ msgstr "Nome"
 
 #. module: membership_withdrawal
 #: model:membership.withdrawal_reason,name:membership_withdrawal.reason_other
+#, fuzzy
 msgid "Other"
-msgstr ""
+msgstr "Outro"
 
 #. module: membership_withdrawal
 #: model:ir.model,name:membership_withdrawal.model_membership_withdrawal_reason
+#, fuzzy
 msgid "Reason for withdrawal in membership"
-msgstr ""
+msgstr "Razón de baixa de asociación"
 
 #. module: membership_withdrawal
 #: model:membership.withdrawal_reason,name:membership_withdrawal.reason_unsatisfied
+#, fuzzy
 msgid "Unsatisfied"
-msgstr ""
+msgstr "Insatisfeito"
 
 #. module: membership_withdrawal
 #: model_terms:ir.ui.view,arch_db:membership_withdrawal.view_res_partner_member_filter
+#, fuzzy
 msgid "Withdrawal Month"
-msgstr ""
+msgstr "Mes de baixa"
 
 #. module: membership_withdrawal
 #: model:ir.model.fields,field_description:membership_withdrawal.field_membership_membership_line__date_withdrawal
+#, fuzzy
 msgid "Withdrawal date"
-msgstr ""
+msgstr "Data de baixa"
 
 #. module: membership_withdrawal
 #: model:ir.model.fields,help:membership_withdrawal.field_res_partner__membership_last_withdrawal_date
 #: model:ir.model.fields,help:membership_withdrawal.field_res_users__membership_last_withdrawal_date
+#, fuzzy
 msgid "Withdrawal date of current membership period"
-msgstr ""
+msgstr "Data de baixa do período actual de asociación"
 
 #. module: membership_withdrawal
 #: model_terms:ir.ui.view,arch_db:membership_withdrawal.view_res_partner_member_filter
+#, fuzzy
 msgid "Withdrawal month"
-msgstr ""
+msgstr "Mes de baixa"
 
 #. module: membership_withdrawal
 #: model:ir.model.fields,field_description:membership_withdrawal.field_membership_membership_line__withdrawal_reason_id
 #: model_terms:ir.ui.view,arch_db:membership_withdrawal.view_res_partner_member_filter
+#, fuzzy
 msgid "Withdrawal reason"
-msgstr ""
+msgstr "Razón da baixa"
 
 #. module: membership_withdrawal
 #: model:ir.model.fields,help:membership_withdrawal.field_res_partner__membership_last_withdrawal_reason_id
 #: model:ir.model.fields,help:membership_withdrawal.field_res_users__membership_last_withdrawal_reason_id
+#, fuzzy
 msgid "Withdrawal reason of current membership period"
-msgstr ""
+msgstr "Razón da baixa no período actual de asociación"
 
 #~ msgid "Partner"
 #~ msgstr "Empresa"
