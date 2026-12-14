@@ -9,76 +9,92 @@ msgstr ""
 "Project-Id-Version: Odoo Server 11.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2018-01-05 03:40+0000\n"
-"PO-Revision-Date: 2018-01-05 03:40+0000\n"
-"Last-Translator: OCA Transbot <transbot@odoo-community.org>, 2018\n"
+"PO-Revision-Date: 2026-12-14 18:46+0000\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: Galician (https://www.transifex.com/oca/teams/23907/gl/)\n"
 "Language: gl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: membership_extension
 #: model:ir.model.fields,help:membership_extension.field_res_partner__is_adhered_member
 #: model:ir.model.fields,help:membership_extension.field_res_users__is_adhered_member
+#, fuzzy
 msgid ""
 "A member who is associated to another one, but whose membership are "
 "independent."
-msgstr ""
+msgstr "Un socio asociado a outro pero cuxa data de inicio é independente."
 
 #. module: membership_extension
 #: model:ir.model.fields,help:membership_extension.field_res_partner__associate_member
 #: model:ir.model.fields,help:membership_extension.field_res_users__associate_member
+#, fuzzy
 msgid ""
 "A member with whom you want to associate your membership.It will consider "
 "the membership state of the associated member."
 msgstr ""
+"Un membro co que desexa asociar a súa afiliación. Terase en conta o estado "
+"de afiliación do membro asociado."
 
 #. module: membership_extension
 #. odoo-python
 #: code:addons/membership_extension/models/product_template.py:0
+#, fuzzy
 msgid "A membership product must have a start date and an end date."
 msgstr ""
+"Un produto de afiliación debe ter unha data de inicio e unha data de fin."
 
 #. module: membership_extension
 #: model:ir.model.fields,help:membership_extension.field_membership_membership_line__member_price
+#, fuzzy
 msgid "Amount for the membership"
-msgstr ""
+msgstr "Importe para a afiliación"
 
 #. module: membership_extension
 #: model:ir.model.fields,field_description:membership_extension.field_res_partner__associate_member
 #: model:ir.model.fields,field_description:membership_extension.field_res_users__associate_member
+#, fuzzy
 msgid "Associate Member"
-msgstr ""
+msgstr "Membro asociado"
 
 #. module: membership_extension
 #. odoo-python
 #: code:addons/membership_extension/models/membership_line.py:0
+#, fuzzy
 msgid ""
 "Can not remove membership line related to an invoice. Please, cancel invoice "
 "or remove invoice line instead"
 msgstr ""
+"Non é posible borrar liñas de afiliación relacionadas cunha factura. Como "
+"alternativa, cancele a factura ou elimine a liña da factura"
 
 #. module: membership_extension
 #: model:ir.model.fields,field_description:membership_extension.field_res_partner__membership_cancel
 #: model:ir.model.fields,field_description:membership_extension.field_res_users__membership_cancel
+#, fuzzy
 msgid "Cancel Membership Date"
-msgstr ""
+msgstr "Data de cancelación da afiliación"
 
 #. module: membership_extension
 #: model:ir.model.fields.selection,name:membership_extension.selection__res_partner__membership_state__canceled
+#, fuzzy
 msgid "Cancelled Member"
-msgstr ""
+msgstr "Membro cancelado"
 
 #. module: membership_extension
 #: model:ir.model.fields,field_description:membership_extension.field_membership_membership_category__company_id
+#, fuzzy
 msgid "Company"
-msgstr ""
+msgstr "Empresa"
 
 #. module: membership_extension
 #: model:ir.model,name:membership_extension.model_res_partner
+#, fuzzy
 msgid "Contact"
-msgstr ""
+msgstr "Contacto"
 
 #. module: membership_extension
 #: model:ir.model.fields,field_description:membership_extension.field_membership_membership_category__create_uid
@@ -93,68 +109,80 @@ msgstr "Creado en"
 #. module: membership_extension
 #: model:ir.model.fields,field_description:membership_extension.field_res_partner__membership_state
 #: model:ir.model.fields,field_description:membership_extension.field_res_users__membership_state
+#, fuzzy
 msgid "Current Membership Status"
-msgstr ""
+msgstr "Estado actual de afiliación"
 
 #. module: membership_extension
 #: model:ir.model.fields,help:membership_extension.field_res_partner__membership_start_adhered
 #: model:ir.model.fields,help:membership_extension.field_res_users__membership_start_adhered
+#, fuzzy
 msgid "Date from which partner is adhered."
-msgstr ""
+msgstr "Data desde a cal está adherido."
 
 #. module: membership_extension
 #: model:ir.model.fields,help:membership_extension.field_res_partner__membership_cancel
 #: model:ir.model.fields,help:membership_extension.field_res_users__membership_cancel
+#, fuzzy
 msgid "Date on which membership has been cancelled."
-msgstr ""
+msgstr "Data desde a cal se cancela a afiliación."
 
 #. module: membership_extension
 #: model:ir.model.fields,help:membership_extension.field_res_partner__membership_stop
 #: model:ir.model.fields,help:membership_extension.field_res_users__membership_stop
+#, fuzzy
 msgid "Date when the latest partner's membership ends."
-msgstr ""
+msgstr "Data en que remata a última afiliación do socio."
 
 #. module: membership_extension
 #: model:ir.model.fields,help:membership_extension.field_res_partner__membership_last_start
 #: model:ir.model.fields,help:membership_extension.field_res_users__membership_last_start
+#, fuzzy
 msgid "Date when the partner became a member for the last time."
-msgstr ""
+msgstr "Data en que o socio se fixo membro por última vez."
 
 #. module: membership_extension
 #: model:ir.model.fields,field_description:membership_extension.field_membership_membership_category__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: membership_extension
 #: model:ir.model.fields,help:membership_extension.field_res_partner__membership_start
 #: model:ir.model.fields,help:membership_extension.field_res_users__membership_start
+#, fuzzy
 msgid "Earliest historical date this partner ever became a member."
-msgstr ""
+msgstr "Data histórica máis antiga en que este socio se fixo membro."
 
 #. module: membership_extension
 #: model:ir.model.constraint,message:membership_extension.constraint_membership_membership_line_start_date_greater
+#, fuzzy
 msgid "Error ! Ending Date cannot be set before Beginning Date."
-msgstr ""
+msgstr "Erro! A data de fin non pode ser anterior á data de inicio."
 
 #. module: membership_extension
 #: model:ir.model.fields.selection,name:membership_extension.selection__res_partner__membership_state__free
+#, fuzzy
 msgid "Free Member"
-msgstr ""
+msgstr "Membro gratuíto"
 
 #. module: membership_extension
 #: model:ir.model.fields,field_description:membership_extension.field_membership_membership_line__date_from
+#, fuzzy
 msgid "From"
-msgstr ""
+msgstr "Desde"
 
 #. module: membership_extension
 #: model:membership.membership_category,name:membership_extension.membership_category_gold
+#, fuzzy
 msgid "Gold"
-msgstr ""
+msgstr "Ouro"
 
 #. module: membership_extension
 #: model:ir.module.category,description:membership_extension.module_category_membership_management
+#, fuzzy
 msgid "Helps you manage operations for managing memberships."
-msgstr ""
+msgstr "Axúdalle a xestionar as operacións de xestión das afiliacións."
 
 #. module: membership_extension
 #: model:ir.model.fields,field_description:membership_extension.field_membership_membership_category__id
@@ -170,12 +198,14 @@ msgstr "Factura"
 #. module: membership_extension
 #: model:ir.model.fields,field_description:membership_extension.field_res_partner__is_adhered_member
 #: model:ir.model.fields,field_description:membership_extension.field_res_users__is_adhered_member
+#, fuzzy
 msgid "Is Adhered Member"
-msgstr ""
+msgstr "É membro adherido"
 
 #. module: membership_extension
 #: model:ir.model.fields,help:membership_extension.field_res_partner__membership_state
 #: model:ir.model.fields,help:membership_extension.field_res_users__membership_state
+#, fuzzy
 msgid ""
 "It indicates the membership state.\n"
 "-Non Member: A partner who has not applied for any membership.\n"
@@ -186,9 +216,18 @@ msgid ""
 "-Invoiced Member: A member whose invoice has been created.\n"
 "-Paying member: A member who has paid the membership fee."
 msgstr ""
+"Indica o estado da afiliación.\n"
+"- Non membro: Unha empresa que non solicitou ningunha afiliación.\n"
+"- Membro cancelado: Un membro que cancelou a súa afiliación.\n"
+"- Membro antigo: Un membro cuxa afiliación expirou.\n"
+"- Membro en espera: Un membro que solicitou a afiliación e cuxa factura se "
+"vai crear.\n"
+"- Membro facturado: Un membro cuxa factura foi creada.\n"
+"- Membro pagado: Un membro que pagou a cota de afiliación."
 
 #. module: membership_extension
 #: model:ir.model.fields,help:membership_extension.field_membership_membership_line__state
+#, fuzzy
 msgid ""
 "It indicates the membership status.\n"
 "-Non Member: A member who has not applied for any membership.\n"
@@ -199,21 +238,32 @@ msgid ""
 "-Invoiced Member: A member whose invoice has been created.\n"
 "-Paid Member: A member who has paid the membership amount."
 msgstr ""
+"Indica o estado da afiliación.\n"
+"- Non membro: Un membro que non solicitou ningunha afiliación.\n"
+"- Membro cancelado: Un membro que cancelou a súa afiliación.\n"
+"- Membro antigo: Un membro cuxa afiliación expirou.\n"
+"- Membro en espera: Un membro que solicitou a afiliación e cuxa factura se "
+"vai crear.\n"
+"- Membro facturado: Un membro cuxa factura foi creada.\n"
+"- Membro pagado: Un membro que pagou o importe de afiliación."
 
 #. module: membership_extension
 #: model:ir.model,name:membership_extension.model_account_move
+#, fuzzy
 msgid "Journal Entry"
-msgstr ""
+msgstr "Asento contable"
 
 #. module: membership_extension
 #: model:ir.model,name:membership_extension.model_account_move_line
+#, fuzzy
 msgid "Journal Item"
-msgstr ""
+msgstr "Apunte contable"
 
 #. module: membership_extension
 #: model_terms:ir.ui.view,arch_db:membership_extension.view_res_partner_member_filter
+#, fuzzy
 msgid "Last Start Month"
-msgstr ""
+msgstr "Mes do último inicio"
 
 #. module: membership_extension
 #: model:ir.model.fields,field_description:membership_extension.field_membership_membership_category__write_uid
@@ -227,90 +277,106 @@ msgstr "Última actualización en"
 
 #. module: membership_extension
 #: model:res.groups,name:membership_extension.group_membership_manager
+#, fuzzy
 msgid "Manager"
-msgstr ""
+msgstr "Xerente"
 
 #. module: membership_extension
 #: model:membership.membership_category,name:membership_extension.membership_category_member
+#, fuzzy
 msgid "Member"
-msgstr ""
+msgstr "Membro"
 
 #. module: membership_extension
 #: model:ir.module.category,name:membership_extension.module_category_membership_management
+#, fuzzy
 msgid "Membership"
-msgstr ""
+msgstr "Afiliación"
 
 #. module: membership_extension
 #: model:ir.model.fields,field_description:membership_extension.field_res_partner__membership_start_adhered
 #: model:ir.model.fields,field_description:membership_extension.field_res_users__membership_start_adhered
+#, fuzzy
 msgid "Membership Adhered Start Date"
-msgstr ""
+msgstr "Data de inicio da afiliación adherida"
 
 #. module: membership_extension
 #: model:product.template,name:membership_extension.membership_2_product_template
+#, fuzzy
 msgid "Membership Bronze"
-msgstr ""
+msgstr "Afiliación Bronce"
 
 #. module: membership_extension
 #: model:ir.actions.act_window,name:membership_extension.membership_category_action
 #: model:ir.model.fields,field_description:membership_extension.field_res_partner__membership_category_ids
 #: model:ir.model.fields,field_description:membership_extension.field_res_users__membership_category_ids
 #: model:ir.ui.menu,name:membership_extension.menu_membership_category
+#, fuzzy
 msgid "Membership Categories"
-msgstr ""
+msgstr "Categorías de afiliación"
 
 #. module: membership_extension
 #: model_terms:ir.ui.view,arch_db:membership_extension.view_res_partner_member_filter
+#, fuzzy
 msgid "Membership Category"
-msgstr ""
+msgstr "Categoría de afiliación"
 
 #. module: membership_extension
 #: model:ir.model.fields,field_description:membership_extension.field_res_partner__membership_stop
 #: model:ir.model.fields,field_description:membership_extension.field_res_users__membership_stop
+#, fuzzy
 msgid "Membership End Date"
-msgstr ""
+msgstr "Data de finalización da afiliación"
 
 #. module: membership_extension
 #: model:ir.model.fields,field_description:membership_extension.field_membership_membership_line__member_price
+#, fuzzy
 msgid "Membership Fee"
-msgstr ""
+msgstr "Cota de afiliación"
 
 #. module: membership_extension
 #: model:product.template,name:membership_extension.membership_0_product_template
+#, fuzzy
 msgid "Membership Gold"
-msgstr ""
+msgstr "Afiliación Ouro"
 
 #. module: membership_extension
 #: model:ir.model.fields,field_description:membership_extension.field_res_partner__membership_last_start
 #: model:ir.model.fields,field_description:membership_extension.field_res_users__membership_last_start
+#, fuzzy
 msgid "Membership Last Start Date"
-msgstr ""
+msgstr "Data de inicio do último período"
 
 #. module: membership_extension
 #: model:ir.model,name:membership_extension.model_membership_membership_line
+#, fuzzy
 msgid "Membership Line"
-msgstr ""
+msgstr "Liña da afiliación"
 
 #. module: membership_extension
 #: model:ir.model.fields,field_description:membership_extension.field_account_move_line__membership_lines
+#, fuzzy
 msgid "Membership Lines"
-msgstr ""
+msgstr "Liñas de afiliación"
 
 #. module: membership_extension
 #: model:product.template,name:membership_extension.membership_1_product_template
+#, fuzzy
 msgid "Membership Silver"
-msgstr ""
+msgstr "Afiliación Prata"
 
 #. module: membership_extension
 #: model:ir.model.fields,field_description:membership_extension.field_res_partner__membership_start
 #: model:ir.model.fields,field_description:membership_extension.field_res_users__membership_start
+#, fuzzy
 msgid "Membership Start Date"
-msgstr ""
+msgstr "Data de inicio da afiliación"
 
 #. module: membership_extension
 #: model:ir.model.fields,field_description:membership_extension.field_membership_membership_line__state
+#, fuzzy
 msgid "Membership Status"
-msgstr ""
+msgstr "Estado da afiliación"
 
 #. module: membership_extension
 #: model:ir.model,name:membership_extension.model_membership_membership_category
@@ -318,13 +384,15 @@ msgstr ""
 #: model:ir.model.fields,field_description:membership_extension.field_product_product__membership_category_id
 #: model:ir.model.fields,field_description:membership_extension.field_product_template__membership_category_id
 #: model_terms:ir.ui.view,arch_db:membership_extension.membership_product_search_form_view
+#, fuzzy
 msgid "Membership category"
-msgstr ""
+msgstr "Categoría de afiliación"
 
 #. module: membership_extension
 #: model_terms:ir.ui.view,arch_db:membership_extension.view_partner_form
+#, fuzzy
 msgid "Memberships"
-msgstr ""
+msgstr "Afiliación"
 
 #. module: membership_extension
 #: model:ir.model.fields,field_description:membership_extension.field_membership_membership_category__name
@@ -333,23 +401,27 @@ msgstr "Nome"
 
 #. module: membership_extension
 #: model:ir.model.fields.selection,name:membership_extension.selection__res_partner__membership_state__none
+#, fuzzy
 msgid "Non Member"
-msgstr ""
+msgstr "Non membro"
 
 #. module: membership_extension
 #: model:ir.model.fields.selection,name:membership_extension.selection__res_partner__membership_state__old
+#, fuzzy
 msgid "Old Member"
-msgstr ""
+msgstr "Membro antigo"
 
 #. module: membership_extension
 #: model:ir.model.fields.selection,name:membership_extension.selection__res_partner__membership_state__paid
+#, fuzzy
 msgid "Paid Member"
-msgstr ""
+msgstr "Membro pagado"
 
 #. module: membership_extension
 #: model:ir.model.fields,field_description:membership_extension.field_membership_membership_line__partner
+#, fuzzy
 msgid "Partner"
-msgstr ""
+msgstr "Contacto"
 
 #. module: membership_extension
 #: model:ir.model,name:membership_extension.model_product_template
@@ -358,36 +430,44 @@ msgstr "Produto"
 
 #. module: membership_extension
 #: model:ir.model,name:membership_extension.model_product_product
+#, fuzzy
 msgid "Product Variant"
-msgstr ""
+msgstr "Variante de produto"
 
 #. module: membership_extension
 #: model:membership.membership_category,name:membership_extension.membership_category_silver
+#, fuzzy
 msgid "Silver"
-msgstr ""
+msgstr "Prata"
 
 #. module: membership_extension
 #: model_terms:ir.ui.view,arch_db:membership_extension.view_res_partner_member_filter
+#, fuzzy
 msgid "Starting month of last membership period"
-msgstr ""
+msgstr "Mes de inicio do último período de afiliación"
 
 #. module: membership_extension
 #: model:ir.model.fields,field_description:membership_extension.field_membership_membership_line__date_to
+#, fuzzy
 msgid "To"
-msgstr ""
+msgstr "A"
 
 #. module: membership_extension
 #: model:ir.model.fields.selection,name:membership_extension.selection__res_partner__membership_state__waiting
+#, fuzzy
 msgid "Waiting Member"
-msgstr ""
+msgstr "Membro en espera"
 
 #. module: membership_extension
 #. odoo-python
 #: code:addons/membership_extension/models/membership_category.py:0
+#, fuzzy
 msgid ""
 "You cannot change the Company, as this Membership Category is used by "
 "Product Template (%s), which has an incompatible assigned Company."
 msgstr ""
+"Non se pode cambiar a Empresa, xa que esta categoría de membro é utilizada "
+"polo modelo de produtos (%s), que ten unha Empresa asignada incompatible."
 
 #~ msgid "Last Modified on"
 #~ msgstr "Última modificación"
