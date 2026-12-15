@@ -6,73 +6,87 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-16 00:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: membership_variable_period
 #: model:ir.model.fields.selection,name:membership_variable_period.selection__product_template__membership_type__fixed
+#, fuzzy
 msgid "Fixed dates"
-msgstr ""
+msgstr "Datas fixas"
 
 #. module: membership_variable_period
 #: model_terms:ir.ui.view,arch_db:membership_variable_period.membership_products_form_period
+#, fuzzy
 msgid "Interval"
-msgstr ""
+msgstr "Intervalo"
 
 #. module: membership_variable_period
 #: model:ir.model.fields,field_description:membership_variable_period.field_product_product__membership_interval_unit
 #: model:ir.model.fields,field_description:membership_variable_period.field_product_template__membership_interval_unit
+#, fuzzy
 msgid "Interval Unit"
-msgstr ""
+msgstr "Unidade de intervalo"
 
 #. module: membership_variable_period
 #: model:ir.model.fields,field_description:membership_variable_period.field_product_product__membership_interval_qty
 #: model:ir.model.fields,field_description:membership_variable_period.field_product_template__membership_interval_qty
+#, fuzzy
 msgid "Interval quantity"
-msgstr ""
+msgstr "Cantidade do intervalo"
 
 #. module: membership_variable_period
 #: model:ir.model,name:membership_variable_period.model_account_move_line
+#, fuzzy
 msgid "Journal Item"
-msgstr ""
+msgstr "Apunte contable"
 
 #. module: membership_variable_period
 #: model:ir.model.fields,field_description:membership_variable_period.field_product_product__membership_type
 #: model:ir.model.fields,field_description:membership_variable_period.field_product_template__membership_type
+#, fuzzy
 msgid "Membership Type"
-msgstr ""
+msgstr "Tipo de afiliación"
 
 #. module: membership_variable_period
 #: model:ir.model,name:membership_variable_period.model_product_template
+#, fuzzy
 msgid "Product"
-msgstr ""
+msgstr "Produto"
 
 #. module: membership_variable_period
 #: model:ir.model.fields.selection,name:membership_variable_period.selection__product_template__membership_type__variable
+#, fuzzy
 msgid "Variable periods"
-msgstr ""
+msgstr "Períodos variables"
 
 #. module: membership_variable_period
 #: model:ir.model.fields.selection,name:membership_variable_period.selection__product_template__membership_interval_unit__days
+#, fuzzy
 msgid "days"
-msgstr ""
+msgstr "días"
 
 #. module: membership_variable_period
 #: model:ir.model.fields.selection,name:membership_variable_period.selection__product_template__membership_interval_unit__months
+#, fuzzy
 msgid "months"
-msgstr ""
+msgstr "meses"
 
 #. module: membership_variable_period
 #: model:ir.model.fields.selection,name:membership_variable_period.selection__product_template__membership_interval_unit__weeks
+#, fuzzy
 msgid "weeks"
-msgstr ""
+msgstr "semanas"
 
 #. module: membership_variable_period
 #: model:ir.model.fields.selection,name:membership_variable_period.selection__product_template__membership_interval_unit__years
+#, fuzzy
 msgid "years"
-msgstr ""
+msgstr "anos"
