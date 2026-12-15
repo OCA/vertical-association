@@ -6,101 +6,119 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 16:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: website_membership_gamification
 #: model_terms:ir.ui.view,arch_db:website_membership_gamification.website_membership_gamification_badge_user_kanban_view
+#, fuzzy
 msgid "Assigned to"
-msgstr ""
+msgstr "Asignado a"
 
 #. module: website_membership_gamification
 #: model:ir.model.fields,field_description:website_membership_gamification.field_gamification_badge__badge_url
+#, fuzzy
 msgid "Badge URL"
-msgstr ""
+msgstr "URL do distintivo"
 
 #. module: website_membership_gamification
 #: model:ir.model.fields,field_description:website_membership_gamification.field_res_partner__gamification_badge_ids
 #: model:ir.model.fields,field_description:website_membership_gamification.field_res_users__gamification_badge_ids
 #: model_terms:ir.ui.view,arch_db:website_membership_gamification.website_membership_gamification_view_partner_form
+#, fuzzy
 msgid "Badges"
-msgstr ""
+msgstr "Insignias"
 
 #. module: website_membership_gamification
 #. odoo-python
 #: code:addons/website_membership_gamification/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Both hr_gamification and website_membership_gamification modules are "
 "installed. You need to install user_hr_gamification in order to use both."
 msgstr ""
+"Están instalados os módulos hr_gamification e "
+"website_membership_gamification. Precisa instalar user_hr_gamification para "
+"poder usar ambos."
 
 #. module: website_membership_gamification
 #: model_terms:ir.ui.view,arch_db:website_membership_gamification.partner_view_badge_wizard_reward
+#, fuzzy
 msgid "Cancel"
-msgstr ""
+msgstr "Cancelar"
 
 #. module: website_membership_gamification
 #: model:ir.model,name:website_membership_gamification.model_res_partner
+#, fuzzy
 msgid "Contact"
-msgstr ""
+msgstr "Contacto"
 
 #. module: website_membership_gamification
 #: model:ir.model,name:website_membership_gamification.model_gamification_badge
+#, fuzzy
 msgid "Gamification Badge"
-msgstr ""
+msgstr "Insignia de ludificación"
 
 #. module: website_membership_gamification
 #: model_terms:ir.ui.view,arch_db:website_membership_gamification.partner_view_badge_wizard_reward
+#, fuzzy
 msgid "Grant Badge"
-msgstr ""
+msgstr "Outorgar insignia"
 
 #. module: website_membership_gamification
 #: model_terms:ir.ui.view,arch_db:website_membership_gamification.website_membership_gamification_view_partner_form
+#, fuzzy
 msgid "Grant a Badge"
-msgstr ""
+msgstr "Outorgar unha insignia"
 
 #. module: website_membership_gamification
 #: model:ir.model.fields,field_description:website_membership_gamification.field_res_partner__has_related_users
 #: model:ir.model.fields,field_description:website_membership_gamification.field_res_users__has_related_users
+#, fuzzy
 msgid "Has Related Users"
-msgstr ""
+msgstr "Ten usuarios relacionados"
 
 #. module: website_membership_gamification
 #: model:ir.model.fields,field_description:website_membership_gamification.field_gamification_badge__new_tab_url
+#, fuzzy
 msgid "Open URL in new tab"
-msgstr ""
+msgstr "Abrir URL nunha nova lapela"
 
 #. module: website_membership_gamification
 #: model:ir.model.fields,field_description:website_membership_gamification.field_gamification_badge__website_member_published
+#, fuzzy
 msgid "Published in member directory"
-msgstr ""
+msgstr "Publicado no directorio de membros"
 
 #. module: website_membership_gamification
 #. odoo-python
 #: code:addons/website_membership_gamification/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Reward"
-msgstr ""
+msgstr "Recompensa"
 
 #. module: website_membership_gamification
 #: model_terms:ir.ui.view,arch_db:website_membership_gamification.partner_view_badge_wizard_reward
+#, fuzzy
 msgid "Reward with"
-msgstr ""
+msgstr "Recompensa con"
 
 #. module: website_membership_gamification
 #. odoo-python
 #: code:addons/website_membership_gamification/models/res_partner.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "The partner has no related users."
-msgstr ""
+msgstr "O socio non ten usuarios relacionados."
 
 #. module: website_membership_gamification
 #: model:ir.model.fields,field_description:website_membership_gamification.field_gamification_badge__website_expiration_date
+#, fuzzy
 msgid "Website Expiration Date"
-msgstr ""
+msgstr "Data de caducidade do sitio web"
