@@ -1,0 +1,2 @@
+# Temporary reference to OCA PR 243, remove before merge. Refreshes runboat.
+odoo-addon-membership @ git+https://github.com/OCA/vertical-association.git@refs/pull/243/head#subdirectory=membership
