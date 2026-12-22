@@ -1,0 +1,3 @@
+odoo-addon-membership @ git+https://github.com/OCA/vertical-association.git@refs/pull/243/head#subdirectory=membership
+odoo-addon-membership_delegated_partner @ git+https://github.com/OCA/vertical-association.git@refs/pull/245/head#subdirectory=membership_delegated_partner
+odoo-addon-contract @ git+https://github.com/OCA/contract.git@refs/pull/1566/head#subdirectory=contract
