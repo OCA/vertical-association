@@ -9,7 +9,6 @@ class AccountAnalyticAccount(models.Model):
 
     delegated_member_id = fields.Many2one(
         comodel_name="res.partner",
-        string="Delegated Member",
     )
 
     def _prepare_invoice(self, date_invoice, journal=None):

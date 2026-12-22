@@ -1,19 +1,22 @@
 # Copyright 2017 Tecnativa - David Vidal
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
+from odoo import fields
 
 from odoo.addons.contract.tests.test_contract import TestContractBase
 
 
 class TestMembershipDelegateSetup(TestContractBase):
+    _test_user_groups = None
+
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
         cls.partner2 = cls.env["res.partner"].create({"name": "Mrs. Odoo"})
-        cls.product_1.write(
+        cls.product_1.product_tmpl_id.write(
             {
-                "membership_date_from": "2023-01-01",
-                "membership_date_to": "2023-01-02",
                 "membership": True,
+                "membership_date_from": fields.Date.from_string("2023-01-01"),
+                "membership_date_to": fields.Date.from_string("2023-01-02"),
             }
         )
         cls.contract.delegated_member_id = cls.partner2
